@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Umesh Pansare 👋
 
-<!--
-**pansareumesh265-code/pansareumesh265-code** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Data Analyst | Python | SQL | Excel
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm an aspiring Data Analyst passionate about working with data, solving problems, and learning new technologies.
+
+### 🛠️ Technical Skills
+- **Python:** NumPy, Pandas
+- **SQL:** MySQL, Joins, Subqueries, Window Functions
+- **Excel:** Data Cleaning, Formulas, Data Analysis
+- **Power BI:** Currently Learning
+
+### 📊 What I'm Learning
+- Data Analysis
+- Data Cleaning and Manipulation
+- SQL Query Optimization
+- Data Visualization
+- Python for Data Analysis
+
+### 🚀 My Goals
+- Build real-world Data Analytics projects.
+- Improve my technical and problem-solving skills.
+- Become a successful Data Analyst.
+
+### 📂 My Projects
+Check out my repositories to explore my learning journey and projects.
+
+### 📫 Connect With Me
+- GitHub: https://github.com/pansareumesh265-code
+
+---
+⭐ Thanks for visiting my profile!
